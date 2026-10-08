@@ -1,7 +1,7 @@
 cabal-version:      3.0
 
 name:               lrclib-client
-version:            0.3.1
+version:            0.3.2
 synopsis:           A Haskell client for the LrcLib API (lyrics database)
 description:
   This library provides types and functions to interact with the
@@ -10,7 +10,7 @@ description:
 
 homepage:           https://github.com/proggerx/lrclib-client
 bug-reports:        https://github.com/proggerx/lrclib-client/issues
-license:            GPL-3.0-only
+license:            ISC
 license-file:       LICENSE
 author:             Sand Gurt <x@proggers.ru>
 maintainer:         Sand Gurt <x@proggers.ru>
