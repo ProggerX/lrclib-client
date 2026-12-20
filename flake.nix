@@ -1,6 +1,6 @@
 {
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-25.11";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     flake-parts.url = "github:hercules-ci/flake-parts";
   };
   outputs = {
@@ -14,7 +14,7 @@
         hpkgs = pkgs.haskellPackages;
         opts = {
           root = ./.;
-          source-overrides = {}; # Put overrides here
+          source-overrides = {};
         };
         pkg = op': hpkgs.developPackage (opts // op');
       in {
